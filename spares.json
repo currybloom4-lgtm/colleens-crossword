@@ -1427,7 +1427,7 @@
      "row": 0,
      "col": 2,
      "answer": "CROSSING",
-     "clue": "Place to cross the street"
+     "clue": "Place to wait for the walk signal"
     },
     {
      "num": 2,
@@ -1795,7 +1795,7 @@
      "row": 4,
      "col": 0,
      "answer": "SNOW",
-     "clue": "Stuff for a snowman"
+     "clue": "Flakes from the sky"
     },
     {
      "num": 7,

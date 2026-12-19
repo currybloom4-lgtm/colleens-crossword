@@ -7,8 +7,46 @@ Usage:
   python3 tools/crossword.py make  --words words.json --date 2026-12-20 --out puzzles/2026-12-20.json [--seed N]
   python3 tools/crossword.py check puzzles/2026-12-20.json
   python3 tools/crossword.py spares --words tools/wordbank.json --count 30 --out spares.json
+  python3 tools/crossword.py quiz  puzzles/*.json spares.json --out /tmp/quiz.json
+  python3 tools/crossword.py grade puzzles/*.json spares.json --guesses /tmp/guesses.json --mark
+
+Checks done by `check` (all automatic):
+  every answer is in tools/enable1.txt (the ENABLE word list, public domain)
+  grid shape, numbering, word count and lengths are correct
+  clues: present, no hyphens or dashes, short, never repeated, never contain an answer or its stem
 """
-import argparse, json, random, re, sys, hashlib
+import argparse, json, random, re, sys, hashlib, os, glob
+
+_DICT = None
+def dictionary():
+    """The ENABLE word list (public domain), one lowercase word per line."""
+    global _DICT
+    if _DICT is None:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "enable1.txt")
+        _DICT = set(open(path).read().split())
+    return _DICT
+
+def is_word(w):
+    return w.lower() in dictionary()
+
+MAX_CLUE = 60
+
+def clue_problems(answer, clue, all_answers):
+    """Automatic clue rules. Returns a list of problems (empty means fine)."""
+    out = []
+    if not clue.strip():
+        return ["missing clue"]
+    if "-" in clue or "\u2013" in clue or "\u2014" in clue:
+        out.append("clue has a hyphen or dash")
+    if len(clue) > MAX_CLUE:
+        out.append(f"clue longer than {MAX_CLUE} characters")
+    words = re.findall(r"[A-Z]+", clue.upper())
+    for a in all_answers:
+        stem = a if len(a) <= 4 else a[:4]
+        for w in words:
+            if w == a or w == a + "S" or (len(stem) >= 4 and w.startswith(stem)):
+                out.append(f"clue gives away {a} (uses '{w.lower()}')")
+    return out
 
 MIN_WORDS, MAX_WORDS = 5, 8
 MIN_LEN, MAX_LEN = 3, 8
@@ -20,7 +58,7 @@ def clean(entries):
     seen, out = set(), []
     for w, c in entries:
         w = re.sub(r"[^A-Z]", "", w.upper())
-        if MIN_LEN <= len(w) <= MAX_LEN and w not in seen and c.strip():
+        if MIN_LEN <= len(w) <= MAX_LEN and w not in seen and c.strip() and is_word(w):
             seen.add(w)
             out.append((w, c.strip()))
     return out
@@ -175,19 +213,20 @@ def check(p):
     for e in found:
         if not (MIN_LEN <= len(e["answer"]) <= MAX_LEN):
             errs.append(f"bad length: {e['answer']}")
-    for d in ("across", "down"):
-        for e in p["clues"][d]:
-            if not e.get("clue"):
-                errs.append(f"missing clue: {e['answer']}")
     answers = [e["answer"] for e in found]
     if len(set(answers)) != len(answers):
         errs.append("repeated answer")
+    clues_seen = set()
     for d in ("across", "down"):
         for e in p["clues"][d]:
-            ctext = re.sub(r"[^A-Z]", " ", e.get("clue", "").upper())
-            for a in answers:
-                if re.search(r"\b" + a + r"S?\b", ctext) or (a in ctext.replace(" ", "") and len(a) >= 5):
-                    errs.append(f"clue for {e['answer']} gives away {a}")
+            if not is_word(e["answer"]):
+                errs.append(f"{e['answer']} is not in the ENABLE word list")
+            for prob in clue_problems(e["answer"], e.get("clue", ""), answers):
+                errs.append(f"{e['num']}{d[0].upper()} {e['answer']}: {prob}")
+            key = e.get("clue", "").strip().lower()
+            if key in clues_seen:
+                errs.append(f"repeated clue: {e.get('clue')}")
+            clues_seen.add(key)
     # connected
     cells = {(r, c) for r in range(len(rows)) for c in range(len(rows[0])) if rows[r][c] != "."}
     if cells:
@@ -239,6 +278,58 @@ def make(entries, date, seed=None, avoid=()):
     return best[1]
 
 
+def iter_puzzles(files):
+    for f in files:
+        data = json.load(open(f))
+        items = data if isinstance(data, list) else [data]
+        for i, p in enumerate(items):
+            yield f, i, p, data
+
+
+def quiz(files, out, all_=False):
+    """Write the clues only (no answers) for a blind solver."""
+    q = []
+    for f, i, p, _ in iter_puzzles(files):
+        if p.get("reviewed") and not all_:
+            continue
+        for d in ("across", "down"):
+            for e in p["clues"][d]:
+                q.append({"id": f"{f}|{i}|{e['num']}{d[0].upper()}", "clue": e["clue"], "letters": len(e["answer"])})
+    json.dump(q, open(out, "w"), indent=1)
+    print(f"wrote {len(q)} clues to {out}")
+
+
+def grade(files, guesses_path, mark):
+    """Compare a blind solver's guesses with the real answers."""
+    guesses = json.load(open(guesses_path))
+    fails, checked = [], {}
+    for f, i, p, _ in iter_puzzles(files):
+        for d in ("across", "down"):
+            for e in p["clues"][d]:
+                gid = f"{f}|{i}|{e['num']}{d[0].upper()}"
+                if gid not in guesses:
+                    continue
+                got = [re.sub(r"[^A-Z]", "", g.upper()) for g in guesses[gid]][:3]
+                ok = e["answer"] in got
+                checked.setdefault((f, i), []).append(ok)
+                if not ok:
+                    fails.append(f"{p['date']} {e['num']}{d[0].upper()} {e['answer']}: clue '{e['clue']}' got {got}")
+    for x in fails:
+        print("UNFAIR", x)
+    print(f"{sum(len(v) for v in checked.values())} clues graded, {len(fails)} unfair")
+    if mark:
+        by_file = {}
+        for f, i, p, data in iter_puzzles(files):
+            res = checked.get((f, i))
+            if res and all(res):
+                p["reviewed"] = True
+            by_file[f] = data
+        for f, data in by_file.items():
+            json.dump(data, open(f, "w"), indent=1)
+        print("marked puzzles with every clue solved as reviewed")
+    return len(fails)
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -247,7 +338,15 @@ def main():
     c = sub.add_parser("check"); c.add_argument("files", nargs="+")
     s = sub.add_parser("spares"); s.add_argument("--words", required=True); s.add_argument("--count", type=int, default=30)
     s.add_argument("--out", required=True)
+    qz = sub.add_parser("quiz"); qz.add_argument("files", nargs="+"); qz.add_argument("--out", required=True)
+    qz.add_argument("--all", action="store_true")
+    gr = sub.add_parser("grade"); gr.add_argument("files", nargs="+"); gr.add_argument("--guesses", required=True)
+    gr.add_argument("--mark", action="store_true")
     a = ap.parse_args()
+    if a.cmd == "quiz":
+        return quiz(a.files, a.out, a.all)
+    if a.cmd == "grade":
+        sys.exit(1 if grade(a.files, a.guesses, a.mark) else 0)
     if a.cmd == "make":
         avoid = []
         if a.avoid:

@@ -10,6 +10,7 @@ A daily mini crossword for two. Same puzzle on both phones, each person's time s
 - `spares.json`: 30 backup puzzles, used on any day with no puzzle file
 - `supabase.sql`: makes the scores table
 - `tools/crossword.py`: makes and checks puzzles
+- `tools/enable1.txt`: the ENABLE word list (public domain). Every answer must be in it.
 - `tools/NIGHTLY.md`: what the nightly task does
 
 ## Make a puzzle by hand
