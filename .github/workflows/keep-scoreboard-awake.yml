@@ -1,0 +1,23 @@
+# Reads the scores table once a day so Supabase never pauses the free project.
+name: Keep scoreboard awake
+on:
+  schedule:
+    - cron: "17 14 * * *"   # every day, about 9:17 AM New York time
+  workflow_dispatch: {}      # lets you run it by hand from the Actions tab
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the scores table
+        run: |
+          URL=$(node -e "global.window={};require('./config.js');process.stdout.write(window.MINI_CONFIG.supabaseUrl)")
+          KEY=$(node -e "global.window={};require('./config.js');process.stdout.write(window.MINI_CONFIG.supabaseKey)")
+          for i in 1 2 3; do
+            CODE=$(curl -s -o /dev/null -w "%{http_code}" -H "apikey: $KEY" "$URL/rest/v1/scores?select=id&limit=1")
+            echo "Supabase answered $CODE"
+            [ "$CODE" = "200" ] && exit 0
+            sleep 30
+          done
+          echo "Scoreboard did not answer. It may be paused: open supabase.com and click Resume project."
+          exit 1
