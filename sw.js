@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION whenever app files change so phones pick up the update.
-const VERSION = "mini-v1";
+const VERSION = "mini-v2";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "config.js", "spares.json", "manifest.json",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 

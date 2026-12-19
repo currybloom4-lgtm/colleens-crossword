@@ -1,4 +1,4 @@
-/* Mini Race: a daily mini crossword you race against each other. */
+/* Colleen's Crossword: a daily mini crossword you race against each other. */
 (() => {
   const CFG = window.MINI_CONFIG || {};
   const $ = (id) => document.getElementById(id);

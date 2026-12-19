@@ -1,4 +1,4 @@
-# Mini Race
+# Colleen's Crossword
 
 A daily mini crossword for two. Same puzzle on both phones, each person's time stays hidden until they finish.
 

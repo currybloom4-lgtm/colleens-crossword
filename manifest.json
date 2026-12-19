@@ -1,6 +1,6 @@
 {
-  "name": "Mini Race",
-  "short_name": "Mini Race",
+  "name": "Colleen's Crossword",
+  "short_name": "Colleen's Crossword",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
