@@ -1,0 +1,65 @@
+:root {
+  --ink: #121212;
+  --muted: #6b6b6b;
+  --line: #121212;
+  --block: #121212;
+  --word: #a7d8ff;
+  --cell: #ffda00;
+  --bg: #ffffff;
+  --soft: #f3f3f3;
+  --accent: #4f85e5;
+  --good: #2e8b57;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  overscroll-behavior: none; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+#app { height: 100%; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.hidden { display: none !important; }
+
+.screen { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; }
+.logo { font-family: Georgia, "Times New Roman", serif; font-size: 40px; margin: 0; letter-spacing: -0.5px; }
+.sub { font-size: 18px; margin: 0; color: var(--ink); }
+.fine { font-size: 14px; color: var(--muted); margin: 0; max-width: 300px; }
+.stack { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 280px; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+.big { background: var(--ink); color: #fff; border-radius: 999px; padding: 14px 28px; font-size: 18px; font-weight: 600; min-width: 200px; }
+.big.secondary { background: var(--soft); color: var(--ink); }
+.link { color: var(--accent); font-size: 15px; padding: 8px; }
+.icon { font-size: 22px; width: 44px; height: 44px; display: grid; place-items: center; }
+
+/* Play screen */
+#screen-play { justify-content: flex-start; padding: 0; gap: 0; }
+.topbar { width: 100%; display: grid; grid-template-columns: 60px 1fr 60px; align-items: center; padding: 6px 8px; border-bottom: 1px solid #e4e4e4; }
+#btn-pause { font-size: 15px; }
+#timer { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.topbar-right { font-size: 12px; color: var(--muted); text-align: right; padding-right: 6px; }
+#grid-wrap { flex: 1; width: 100%; display: flex; align-items: center; justify-content: center; padding: 10px; min-height: 0; }
+#grid { display: grid; border: 2px solid var(--line); }
+.cell { position: relative; border: 0.5px solid #9a9a9a; background: #fff; display: grid; place-items: center; font-weight: 600; text-transform: uppercase; }
+.cell.block { background: var(--block); border-color: var(--block); }
+.cell.word { background: var(--word); }
+.cell.sel { background: var(--cell); }
+.cell .num { position: absolute; top: 1px; left: 3px; font-size: 0.26em; font-weight: 500; line-height: 1; }
+.cell .ch { line-height: 1; }
+.solved .cell .ch { color: var(--accent); }
+
+#toast { position: absolute; left: 50%; transform: translateX(-50%); top: 70px; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 15px; z-index: 5; }
+
+#cluebar { width: 100%; display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; background: var(--word); min-height: 64px; }
+#clue-text { font-size: 17px; text-align: left; padding: 6px 4px; line-height: 1.25; }
+#clue-text b { margin-right: 6px; }
+
+#keyboard { width: 100%; background: #d1d4d9; padding: 6px 3px calc(6px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 8px; }
+.krow { display: flex; justify-content: center; gap: 5px; }
+.key { flex: 1; max-width: 40px; height: 46px; background: #fff; border-radius: 5px; box-shadow: 0 1px 0 #898a8d; font-size: 20px; display: grid; place-items: center; }
+.key.wide { max-width: 64px; flex: 1.6; font-size: 18px; }
+.key:active { background: #bbb; }
+
+/* Results */
+#results { width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 10px; margin: 8px 0; }
+.res { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-radius: 14px; background: var(--soft); font-size: 18px; }
+.res .t { font-weight: 700; font-variant-numeric: tabular-nums; }
+.res.win { background: #e6f4ea; }
+.res.win .name::after { content: " 🏆"; }
+.verdict { font-size: 17px; font-weight: 600; margin-top: 4px; }

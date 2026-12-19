@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-19",
+ "width": 7,
+ "height": 7,
+ "grid": [
+  "......T",
+  ".I.WINE",
+  ".C.I..E",
+  "TENNIS.",
+  "I..T.N.",
+  "D.MELON",
+  "E..R.W."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "row": 1,
+    "col": 3,
+    "answer": "WINE",
+    "clue": "Merlot, for one"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 0,
+    "answer": "TENNIS",
+    "clue": "Sport with aces"
+   },
+   {
+    "num": 6,
+    "row": 5,
+    "col": 2,
+    "answer": "MELON",
+    "clue": "Honeydew, for one"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 6,
+    "answer": "TEE",
+    "clue": "Golf ball holder"
+   },
+   {
+    "num": 2,
+    "row": 1,
+    "col": 1,
+    "answer": "ICE",
+    "clue": "What a Zamboni smooths"
+   },
+   {
+    "num": 3,
+    "row": 1,
+    "col": 3,
+    "answer": "WINTER",
+    "clue": "Ski season"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 0,
+    "answer": "TIDE",
+    "clue": "Ocean's ebb and flow"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 5,
+    "answer": "SNOW",
+    "clue": "Stuff for a snowman"
+   }
+  ]
+ }
+}

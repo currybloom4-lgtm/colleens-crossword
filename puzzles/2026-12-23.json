@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-23",
+ "width": 7,
+ "height": 8,
+ "grid": [
+  "S......",
+  "ARC....",
+  "N.ART..",
+  "D.N....",
+  "WEDDING",
+  "I.L.C.O",
+  "CREPE.L",
+  "H.....F"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 2,
+    "row": 1,
+    "col": 0,
+    "answer": "ARC",
+    "clue": "Rainbow shape"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 2,
+    "answer": "ART",
+    "clue": "What a museum hangs"
+   },
+   {
+    "num": 5,
+    "row": 4,
+    "col": 0,
+    "answer": "WEDDING",
+    "clue": "Big day for a bride"
+   },
+   {
+    "num": 8,
+    "row": 6,
+    "col": 0,
+    "answer": "CREPE",
+    "clue": "Thin French pancake"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 0,
+    "answer": "SANDWICH",
+    "clue": "Lunch between bread"
+   },
+   {
+    "num": 3,
+    "row": 1,
+    "col": 2,
+    "answer": "CANDLE",
+    "clue": "Wick holder"
+   },
+   {
+    "num": 6,
+    "row": 4,
+    "col": 4,
+    "answer": "ICE",
+    "clue": "What a Zamboni smooths"
+   },
+   {
+    "num": 7,
+    "row": 4,
+    "col": 6,
+    "answer": "GOLF",
+    "clue": "Game with birdies and bogeys"
+   }
+  ]
+ }
+}

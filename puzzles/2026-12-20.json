@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-20",
+ "width": 8,
+ "height": 7,
+ "grid": [
+  "A....W..",
+  "CHAMPION",
+  "E..I.Z.O",
+  "...TOAST",
+  "O..T.R.E",
+  "ALOE.D..",
+  "R..N...."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "row": 1,
+    "col": 0,
+    "answer": "CHAMPION",
+    "clue": "Title winner"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 3,
+    "answer": "TOAST",
+    "clue": "Wedding speech"
+   },
+   {
+    "num": 8,
+    "row": 5,
+    "col": 0,
+    "answer": "ALOE",
+    "clue": "Sunburn soother"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 0,
+    "answer": "ACE",
+    "clue": "Card that can be high or low"
+   },
+   {
+    "num": 2,
+    "row": 0,
+    "col": 5,
+    "answer": "WIZARD",
+    "clue": "Merlin, for one"
+   },
+   {
+    "num": 4,
+    "row": 1,
+    "col": 3,
+    "answer": "MITTEN",
+    "clue": "Thumb only glove"
+   },
+   {
+    "num": 5,
+    "row": 1,
+    "col": 7,
+    "answer": "NOTE",
+    "clue": "Do, re or mi"
+   },
+   {
+    "num": 7,
+    "row": 4,
+    "col": 0,
+    "answer": "OAR",
+    "clue": "Rowing tool"
+   }
+  ]
+ }
+}

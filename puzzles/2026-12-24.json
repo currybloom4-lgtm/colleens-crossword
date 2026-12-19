@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-24",
+ "width": 8,
+ "height": 7,
+ "grid": [
+  "....TACO",
+  ".B..O...",
+  "CREPE.C.",
+  ".I.E..A.",
+  ".DIAMOND",
+  ".E.R..O.",
+  "..PLANE."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 4,
+    "answer": "TACO",
+    "clue": "Tuesday treat"
+   },
+   {
+    "num": 3,
+    "row": 2,
+    "col": 0,
+    "answer": "CREPE",
+    "clue": "Thin French pancake"
+   },
+   {
+    "num": 6,
+    "row": 4,
+    "col": 1,
+    "answer": "DIAMOND",
+    "clue": "Baseball field"
+   },
+   {
+    "num": 7,
+    "row": 6,
+    "col": 2,
+    "answer": "PLANE",
+    "clue": "Way to fly to Australia"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 4,
+    "answer": "TOE",
+    "clue": "Pinky's place on the foot"
+   },
+   {
+    "num": 2,
+    "row": 1,
+    "col": 1,
+    "answer": "BRIDE",
+    "clue": "One saying I do"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 3,
+    "answer": "PEARL",
+    "clue": "Oyster gem"
+   },
+   {
+    "num": 5,
+    "row": 2,
+    "col": 6,
+    "answer": "CANOE",
+    "clue": "Paddled boat"
+   }
+  ]
+ }
+}

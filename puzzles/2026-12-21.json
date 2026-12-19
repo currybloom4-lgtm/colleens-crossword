@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-21",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  ".....C..",
+  "..ECHO..",
+  "..A..O..",
+  "..ROCKET",
+  ".....I..",
+  "LOBSTER.",
+  "...K..Y.",
+  "..MITTEN"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 2,
+    "row": 1,
+    "col": 2,
+    "answer": "ECHO",
+    "clue": "Canyon reply"
+   },
+   {
+    "num": 3,
+    "row": 3,
+    "col": 2,
+    "answer": "ROCKET",
+    "clue": "Space launcher"
+   },
+   {
+    "num": 4,
+    "row": 5,
+    "col": 0,
+    "answer": "LOBSTER",
+    "clue": "Maine shellfish"
+   },
+   {
+    "num": 7,
+    "row": 7,
+    "col": 2,
+    "answer": "MITTEN",
+    "clue": "Thumb only glove"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 5,
+    "answer": "COOKIE",
+    "clue": "Treat for Santa"
+   },
+   {
+    "num": 2,
+    "row": 1,
+    "col": 2,
+    "answer": "EAR",
+    "clue": "Corn unit"
+   },
+   {
+    "num": 5,
+    "row": 5,
+    "col": 3,
+    "answer": "SKI",
+    "clue": "Hit the slopes"
+   },
+   {
+    "num": 6,
+    "row": 5,
+    "col": 6,
+    "answer": "RYE",
+    "clue": "Bread for a Reuben"
+   }
+  ]
+ }
+}

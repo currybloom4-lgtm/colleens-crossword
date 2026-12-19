@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-25",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  "......F.",
+  ".PENGUIN",
+  ".I..O.R.",
+  "PANCAKE.",
+  ".N..L.W.",
+  "COAT.ZOO",
+  "......R.",
+  "...DUNK."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 2,
+    "row": 1,
+    "col": 1,
+    "answer": "PENGUIN",
+    "clue": "Tuxedoed bird"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 0,
+    "answer": "PANCAKE",
+    "clue": "Stack at brunch"
+   },
+   {
+    "num": 5,
+    "row": 5,
+    "col": 0,
+    "answer": "COAT",
+    "clue": "Winter layer"
+   },
+   {
+    "num": 6,
+    "row": 5,
+    "col": 5,
+    "answer": "ZOO",
+    "clue": "Place to see a zebra"
+   },
+   {
+    "num": 7,
+    "row": 7,
+    "col": 3,
+    "answer": "DUNK",
+    "clue": "Slam in basketball"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 6,
+    "answer": "FIREWORK",
+    "clue": "Fourth of July boom"
+   },
+   {
+    "num": 2,
+    "row": 1,
+    "col": 1,
+    "answer": "PIANO",
+    "clue": "Instrument with 88 keys"
+   },
+   {
+    "num": 3,
+    "row": 1,
+    "col": 4,
+    "answer": "GOAL",
+    "clue": "Net result in soccer"
+   }
+  ]
+ }
+}

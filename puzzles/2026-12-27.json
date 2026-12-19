@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-27",
+ "width": 6,
+ "height": 8,
+ "grid": [
+  "RABBIT",
+  ".R..S.",
+  ".E..L.",
+  ".NOVEL",
+  ".A.I..",
+  "..BOAT",
+  "...L.O",
+  "FINALE"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 0,
+    "answer": "RABBIT",
+    "clue": "Easter animal"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 1,
+    "answer": "NOVEL",
+    "clue": "Book of fiction"
+   },
+   {
+    "num": 6,
+    "row": 5,
+    "col": 2,
+    "answer": "BOAT",
+    "clue": "Thing in a harbor"
+   },
+   {
+    "num": 8,
+    "row": 7,
+    "col": 0,
+    "answer": "FINALE",
+    "clue": "Show's last act"
+   }
+  ],
+  "down": [
+   {
+    "num": 2,
+    "row": 0,
+    "col": 1,
+    "answer": "ARENA",
+    "clue": "Garden, for the Knicks"
+   },
+   {
+    "num": 3,
+    "row": 0,
+    "col": 4,
+    "answer": "ISLE",
+    "clue": "Small island"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 3,
+    "answer": "VIOLA",
+    "clue": "Big violin"
+   },
+   {
+    "num": 7,
+    "row": 5,
+    "col": 5,
+    "answer": "TOE",
+    "clue": "Pinky's place on the foot"
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-22",
+ "width": 8,
+ "height": 6,
+ "grid": [
+  "FEAST.D.",
+  "....RAIN",
+  ".ARIA.M.",
+  ".C..IDEA",
+  ".E..N..S",
+  ".......H"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 0,
+    "answer": "FEAST",
+    "clue": "Big holiday meal"
+   },
+   {
+    "num": 4,
+    "row": 1,
+    "col": 4,
+    "answer": "RAIN",
+    "clue": "Reason for an umbrella"
+   },
+   {
+    "num": 5,
+    "row": 2,
+    "col": 1,
+    "answer": "ARIA",
+    "clue": "Opera solo"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 4,
+    "answer": "IDEA",
+    "clue": "Light bulb moment"
+   }
+  ],
+  "down": [
+   {
+    "num": 2,
+    "row": 0,
+    "col": 4,
+    "answer": "TRAIN",
+    "clue": "Metro North vehicle"
+   },
+   {
+    "num": 3,
+    "row": 0,
+    "col": 6,
+    "answer": "DIME",
+    "clue": "Ten cents"
+   },
+   {
+    "num": 5,
+    "row": 2,
+    "col": 1,
+    "answer": "ACE",
+    "clue": "Card that can be high or low"
+   },
+   {
+    "num": 7,
+    "row": 3,
+    "col": 7,
+    "answer": "ASH",
+    "clue": "What a campfire leaves"
+   }
+  ]
+ }
+}

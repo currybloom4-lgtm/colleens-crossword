@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-26",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  "BAKE..F.",
+  "...CEDAR",
+  "...H..R.",
+  "..SOCCER",
+  "..T.A...",
+  ".NEST...",
+  "..A.....",
+  "..M....."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 0,
+    "answer": "BAKE",
+    "clue": "Make cookies"
+   },
+   {
+    "num": 4,
+    "row": 1,
+    "col": 3,
+    "answer": "CEDAR",
+    "clue": "Fragrant wood for a closet"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 2,
+    "answer": "SOCCER",
+    "clue": "Barcelona's sport"
+   },
+   {
+    "num": 7,
+    "row": 5,
+    "col": 1,
+    "answer": "NEST",
+    "clue": "Bird's home"
+   }
+  ],
+  "down": [
+   {
+    "num": 2,
+    "row": 0,
+    "col": 3,
+    "answer": "ECHO",
+    "clue": "Canyon reply"
+   },
+   {
+    "num": 3,
+    "row": 0,
+    "col": 6,
+    "answer": "FARE",
+    "clue": "Subway price"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 2,
+    "answer": "STEAM",
+    "clue": "Kettle output"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 4,
+    "answer": "CAT",
+    "clue": "Pet that purrs"
+   }
+  ]
+ }
+}

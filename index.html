@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Mini Race</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mini Race">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+
+  <section id="screen-who" class="screen hidden">
+    <h1 class="logo">Mini Race</h1>
+    <p class="sub">Who's playing on this phone?</p>
+    <div id="who-buttons" class="stack"></div>
+    <p class="fine">You only pick once. Change it later in the menu.</p>
+  </section>
+
+  <section id="screen-start" class="screen hidden">
+    <h1 class="logo">Mini Race</h1>
+    <p class="sub" id="start-date"></p>
+    <p class="sub" id="start-hello"></p>
+    <button id="btn-play" class="big">Play</button>
+    <p class="fine" id="start-note"></p>
+    <button id="btn-switch" class="link">Not you? Switch player</button>
+  </section>
+
+  <section id="screen-play" class="screen hidden">
+    <header class="topbar">
+      <button id="btn-pause" class="icon" aria-label="Pause">❚❚</button>
+      <div id="timer">0:00</div>
+      <div class="topbar-right" id="play-date"></div>
+    </header>
+    <div id="grid-wrap"><div id="grid"></div></div>
+    <div id="toast" class="hidden"></div>
+    <div id="cluebar">
+      <button id="clue-prev" class="icon" aria-label="Previous clue">‹</button>
+      <div id="clue-text"></div>
+      <button id="clue-next" class="icon" aria-label="Next clue">›</button>
+    </div>
+    <div id="keyboard"></div>
+  </section>
+
+  <section id="screen-paused" class="screen hidden">
+    <h1 class="logo">Paused</h1>
+    <p class="sub">The clock stops while you're away.</p>
+    <button id="btn-resume" class="big">Resume</button>
+  </section>
+
+  <section id="screen-done" class="screen hidden">
+    <h1 class="logo">Solved!</h1>
+    <p class="sub" id="done-date"></p>
+    <div id="results"></div>
+    <p class="fine" id="sync-note"></p>
+    <button id="btn-refresh" class="big secondary">Refresh times</button>
+    <button id="btn-view" class="link">See the finished grid</button>
+  </section>
+
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

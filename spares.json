@@ -1,0 +1,2298 @@
+[
+ {
+  "date": "spare-1",
+  "width": 7,
+  "height": 8,
+  "grid": [
+   ".T..P.M",
+   "SUNRISE",
+   ".L..Z.L",
+   ".I..Z.O",
+   ".P.BARN",
+   "...E.I.",
+   "..CLOCK",
+   "...L.E."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 4,
+     "row": 1,
+     "col": 0,
+     "answer": "SUNRISE",
+     "clue": "Start of the day"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 3,
+     "answer": "BARN",
+     "clue": "Red farm building"
+    },
+    {
+     "num": 7,
+     "row": 6,
+     "col": 2,
+     "answer": "CLOCK",
+     "clue": "Thing with hands and a face"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "TULIP",
+     "clue": "Spring bulb flower"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 4,
+     "answer": "PIZZA",
+     "clue": "NYC slice"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 6,
+     "answer": "MELON",
+     "clue": "Honeydew, for one"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 3,
+     "answer": "BELL",
+     "clue": "Something rung at school"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 5,
+     "answer": "RICE",
+     "clue": "Sushi base"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-2",
+  "width": 6,
+  "height": 8,
+  "grid": [
+   ".R...A",
+   ".Y...X",
+   "PENCIL",
+   "I..I.E",
+   "LION..",
+   "L..ERA",
+   "O..M..",
+   "WIZARD"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 3,
+     "row": 2,
+     "col": 0,
+     "answer": "PENCIL",
+     "clue": "No. 2 writer"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 0,
+     "answer": "LION",
+     "clue": "King of the jungle"
+    },
+    {
+     "num": 6,
+     "row": 5,
+     "col": 3,
+     "answer": "ERA",
+     "clue": "Long stretch of history"
+    },
+    {
+     "num": 7,
+     "row": 7,
+     "col": 0,
+     "answer": "WIZARD",
+     "clue": "Merlin, for one"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "RYE",
+     "clue": "Bread for a Reuben"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 5,
+     "answer": "AXLE",
+     "clue": "Rod between two wheels"
+    },
+    {
+     "num": 3,
+     "row": 2,
+     "col": 0,
+     "answer": "PILLOW",
+     "clue": "Bed cushion"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 3,
+     "answer": "CINEMA",
+     "clue": "Movie house"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-3",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "...BAT.D",
+   "...I.APE",
+   "...K.C.C",
+   "FIREWORK",
+   ".G......",
+   "CLOUD...",
+   ".O......",
+   ".O......"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 3,
+     "answer": "BAT",
+     "clue": "Wooden club at the plate"
+    },
+    {
+     "num": 4,
+     "row": 1,
+     "col": 5,
+     "answer": "APE",
+     "clue": "Copy, like a mimic"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 0,
+     "answer": "FIREWORK",
+     "clue": "Fourth of July boom"
+    },
+    {
+     "num": 7,
+     "row": 5,
+     "col": 0,
+     "answer": "CLOUD",
+     "clue": "Sky puff"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 3,
+     "answer": "BIKE",
+     "clue": "Two wheeler"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 5,
+     "answer": "TACO",
+     "clue": "Tuesday treat"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 7,
+     "answer": "DECK",
+     "clue": "Pack of cards"
+    },
+    {
+     "num": 6,
+     "row": 3,
+     "col": 1,
+     "answer": "IGLOO",
+     "clue": "Ice house"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-4",
+  "width": 8,
+  "height": 7,
+  "grid": [
+   "..MANE..",
+   "..A.....",
+   "..PICNIC",
+   "..L.I..R",
+   "ACE.DOVE",
+   "....E..P",
+   "...BRIDE"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 2,
+     "answer": "MANE",
+     "clue": "Lion's hair"
+    },
+    {
+     "num": 2,
+     "row": 2,
+     "col": 2,
+     "answer": "PICNIC",
+     "clue": "Meal on a blanket"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 0,
+     "answer": "ACE",
+     "clue": "Card that can be high or low"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 4,
+     "answer": "DOVE",
+     "clue": "Peace bird"
+    },
+    {
+     "num": 7,
+     "row": 6,
+     "col": 3,
+     "answer": "BRIDE",
+     "clue": "One saying I do"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 2,
+     "answer": "MAPLE",
+     "clue": "Syrup tree"
+    },
+    {
+     "num": 3,
+     "row": 2,
+     "col": 4,
+     "answer": "CIDER",
+     "clue": "Fall apple drink"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 7,
+     "answer": "CREPE",
+     "clue": "Thin French pancake"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-5",
+  "width": 6,
+  "height": 8,
+  "grid": [
+   ".E.D.O",
+   "SPRINT",
+   ".I.N.T",
+   ".CANOE",
+   "...E.R",
+   "STAR..",
+   ".E....",
+   "SAIL.."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 4,
+     "row": 1,
+     "col": 0,
+     "answer": "SPRINT",
+     "clue": "Short fast race"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 1,
+     "answer": "CANOE",
+     "clue": "Paddled boat"
+    },
+    {
+     "num": 6,
+     "row": 5,
+     "col": 0,
+     "answer": "STAR",
+     "clue": "Hollywood headliner"
+    },
+    {
+     "num": 8,
+     "row": 7,
+     "col": 0,
+     "answer": "SAIL",
+     "clue": "Boat's canvas"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "EPIC",
+     "clue": "Long heroic tale"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "DINNER",
+     "clue": "Evening meal"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 5,
+     "answer": "OTTER",
+     "clue": "Playful river swimmer"
+    },
+    {
+     "num": 7,
+     "row": 5,
+     "col": 1,
+     "answer": "TEA",
+     "clue": "Earl Grey, for one"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-6",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "ROSE..D.",
+   "O...R.O.",
+   "CAPTAIN.",
+   "K.U.I.U.",
+   "E.Z.NOTE",
+   "T.Z.B.S.",
+   ".ELBOW..",
+   "..E.W..."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "ROSE",
+     "clue": "Flower with thorns"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 0,
+     "answer": "CAPTAIN",
+     "clue": "Team leader"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 4,
+     "answer": "NOTE",
+     "clue": "Do, re or mi"
+    },
+    {
+     "num": 7,
+     "row": 6,
+     "col": 1,
+     "answer": "ELBOW",
+     "clue": "Arm joint"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "ROCKET",
+     "clue": "Space launcher"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 6,
+     "answer": "DONUTS",
+     "clue": "Glazed breakfast treats"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 4,
+     "answer": "RAINBOW",
+     "clue": "Arc after a storm"
+    },
+    {
+     "num": 5,
+     "row": 2,
+     "col": 2,
+     "answer": "PUZZLE",
+     "clue": "What you're solving"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-7",
+  "width": 8,
+  "height": 6,
+  "grid": [
+   ".S....H.",
+   ".C..SEA.",
+   "TOAST.L.",
+   ".R..OBOE",
+   "TENOR...",
+   "....MAP."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 3,
+     "row": 1,
+     "col": 4,
+     "answer": "SEA",
+     "clue": "Big body of salt water"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 0,
+     "answer": "TOAST",
+     "clue": "Wedding speech"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 4,
+     "answer": "OBOE",
+     "clue": "Double reed instrument"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 0,
+     "answer": "TENOR",
+     "clue": "High male singer"
+    },
+    {
+     "num": 7,
+     "row": 5,
+     "col": 4,
+     "answer": "MAP",
+     "clue": "Thing to fold in the glove box"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "SCORE",
+     "clue": "Final tally"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 6,
+     "answer": "HALO",
+     "clue": "Angel's ring"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 4,
+     "answer": "STORM",
+     "clue": "Wild weather"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-8",
+  "width": 7,
+  "height": 8,
+  "grid": [
+   ".F.MINT",
+   ".L.U...",
+   "GUEST..",
+   ".T.H.W.",
+   "BEAR.H.",
+   "...OPAL",
+   "...O.L.",
+   "TRUMPET"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "MINT",
+     "clue": "Toothpaste flavor"
+    },
+    {
+     "num": 3,
+     "row": 2,
+     "col": 0,
+     "answer": "GUEST",
+     "clue": "Wedding attendee"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 0,
+     "answer": "BEAR",
+     "clue": "Grizzly, for one"
+    },
+    {
+     "num": 6,
+     "row": 5,
+     "col": 3,
+     "answer": "OPAL",
+     "clue": "October birthstone"
+    },
+    {
+     "num": 7,
+     "row": 7,
+     "col": 0,
+     "answer": "TRUMPET",
+     "clue": "Brass horn"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "FLUTE",
+     "clue": "Champagne glass"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "MUSHROOM",
+     "clue": "Pizza topping with a cap"
+    },
+    {
+     "num": 4,
+     "row": 3,
+     "col": 5,
+     "answer": "WHALE",
+     "clue": "Ocean giant"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-9",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "..I.....",
+   "..D..C.A",
+   "..E..R.R",
+   ".PANCAKE",
+   ".E.E.N.N",
+   "CASTLE.A",
+   ".C......",
+   ".HONEY.."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 4,
+     "row": 3,
+     "col": 1,
+     "answer": "PANCAKE",
+     "clue": "Stack at brunch"
+    },
+    {
+     "num": 6,
+     "row": 5,
+     "col": 0,
+     "answer": "CASTLE",
+     "clue": "Rook, in chess"
+    },
+    {
+     "num": 7,
+     "row": 7,
+     "col": 1,
+     "answer": "HONEY",
+     "clue": "Sweet nickname"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 2,
+     "answer": "IDEA",
+     "clue": "Light bulb moment"
+    },
+    {
+     "num": 2,
+     "row": 1,
+     "col": 5,
+     "answer": "CRANE",
+     "clue": "Tall construction machine"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 7,
+     "answer": "ARENA",
+     "clue": "Garden, for the Knicks"
+    },
+    {
+     "num": 4,
+     "row": 3,
+     "col": 1,
+     "answer": "PEACH",
+     "clue": "Georgia fruit"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 3,
+     "answer": "NET",
+     "clue": "Goal's backing"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-10",
+  "width": 6,
+  "height": 7,
+  "grid": [
+   ".ALARM",
+   ".R.P.A",
+   ".T.PAN",
+   "...L.G",
+   "..HERO",
+   "..A...",
+   "KITE.."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "ALARM",
+     "clue": "Morning wake up call"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 3,
+     "answer": "PAN",
+     "clue": "Skillet"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 2,
+     "answer": "HERO",
+     "clue": "Sub sandwich, in some places"
+    },
+    {
+     "num": 6,
+     "row": 6,
+     "col": 0,
+     "answer": "KITE",
+     "clue": "Thing flown on a windy day"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "ART",
+     "clue": "What a museum hangs"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "APPLE",
+     "clue": "Big one is NYC"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 5,
+     "answer": "MANGO",
+     "clue": "Tropical fruit"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 2,
+     "answer": "HAT",
+     "clue": "Fedora, for one"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-11",
+  "width": 8,
+  "height": 7,
+  "grid": [
+   ".......F",
+   ".....W.E",
+   ".L.CHAIR",
+   "RACE.V.N",
+   ".M.D.E..",
+   ".PEA....",
+   "...RADIO"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 4,
+     "row": 2,
+     "col": 3,
+     "answer": "CHAIR",
+     "clue": "Seat with a back"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 0,
+     "answer": "RACE",
+     "clue": "Sprint or marathon"
+    },
+    {
+     "num": 6,
+     "row": 5,
+     "col": 1,
+     "answer": "PEA",
+     "clue": "Pod resident"
+    },
+    {
+     "num": 7,
+     "row": 6,
+     "col": 3,
+     "answer": "RADIO",
+     "clue": "Way to hear a game"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 7,
+     "answer": "FERN",
+     "clue": "Shady forest plant"
+    },
+    {
+     "num": 2,
+     "row": 1,
+     "col": 5,
+     "answer": "WAVE",
+     "clue": "Surfer's ride"
+    },
+    {
+     "num": 3,
+     "row": 2,
+     "col": 1,
+     "answer": "LAMP",
+     "clue": "Desk light"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 3,
+     "answer": "CEDAR",
+     "clue": "Fragrant wood for a closet"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-12",
+  "width": 7,
+  "height": 7,
+  "grid": [
+   "....F.O",
+   ".FARE.V",
+   "..R.R.E",
+   "E.E.RAN",
+   "DIARY..",
+   "G......",
+   "EARTH.."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 3,
+     "row": 1,
+     "col": 1,
+     "answer": "FARE",
+     "clue": "Subway price"
+    },
+    {
+     "num": 6,
+     "row": 3,
+     "col": 4,
+     "answer": "RAN",
+     "clue": "Did a marathon"
+    },
+    {
+     "num": 7,
+     "row": 4,
+     "col": 0,
+     "answer": "DIARY",
+     "clue": "Private journal"
+    },
+    {
+     "num": 8,
+     "row": 6,
+     "col": 0,
+     "answer": "EARTH",
+     "clue": "Third rock from the sun"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 4,
+     "answer": "FERRY",
+     "clue": "Staten Island boat"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 6,
+     "answer": "OVEN",
+     "clue": "Place to roast a turkey"
+    },
+    {
+     "num": 4,
+     "row": 1,
+     "col": 2,
+     "answer": "AREA",
+     "clue": "Length times width"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 0,
+     "answer": "EDGE",
+     "clue": "Tiny advantage"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-13",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "..P...W.",
+   "..EAGLE.",
+   "..P...D.",
+   "..PARADE",
+   "EVE.I.I.",
+   "..RAVEN.",
+   "....E.G.",
+   "..OAR..."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 3,
+     "row": 1,
+     "col": 2,
+     "answer": "EAGLE",
+     "clue": "Two under par"
+    },
+    {
+     "num": 4,
+     "row": 3,
+     "col": 2,
+     "answer": "PARADE",
+     "clue": "Macy's event in November"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 0,
+     "answer": "EVE",
+     "clue": "Night before a holiday"
+    },
+    {
+     "num": 7,
+     "row": 5,
+     "col": 2,
+     "answer": "RAVEN",
+     "clue": "Poe's bird"
+    },
+    {
+     "num": 8,
+     "row": 7,
+     "col": 2,
+     "answer": "OAR",
+     "clue": "Rowing tool"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 2,
+     "answer": "PEPPER",
+     "clue": "Salt's partner"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 6,
+     "answer": "WEDDING",
+     "clue": "Big day for a bride"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 4,
+     "answer": "RIVER",
+     "clue": "Hudson, for one"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-14",
+  "width": 8,
+  "height": 6,
+  "grid": [
+   "EMU.....",
+   "A.R..DEW",
+   "RING..C.",
+   "...O..H.",
+   "..SALMON",
+   "...L...."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "EMU",
+     "clue": "Big bird that can't fly"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 5,
+     "answer": "DEW",
+     "clue": "Morning drops on the grass"
+    },
+    {
+     "num": 5,
+     "row": 2,
+     "col": 0,
+     "answer": "RING",
+     "clue": "Engagement symbol"
+    },
+    {
+     "num": 7,
+     "row": 4,
+     "col": 2,
+     "answer": "SALMON",
+     "clue": "Pink fish on a bagel"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "EAR",
+     "clue": "Corn unit"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 2,
+     "answer": "URN",
+     "clue": "Big coffee container"
+    },
+    {
+     "num": 4,
+     "row": 1,
+     "col": 6,
+     "answer": "ECHO",
+     "clue": "Canyon reply"
+    },
+    {
+     "num": 6,
+     "row": 2,
+     "col": 3,
+     "answer": "GOAL",
+     "clue": "Net result in soccer"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-15",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "..MASK..",
+   "..A..INK",
+   "CARROT..",
+   "O.A..T..",
+   "O.TIGER.",
+   "K.H..N..",
+   "I.O.....",
+   "E.NOVEL."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 2,
+     "answer": "MASK",
+     "clue": "Halloween face cover"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 5,
+     "answer": "INK",
+     "clue": "Tattoo fluid"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 0,
+     "answer": "CARROT",
+     "clue": "Snowman's nose"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 2,
+     "answer": "TIGER",
+     "clue": "Striped big cat"
+    },
+    {
+     "num": 6,
+     "row": 7,
+     "col": 2,
+     "answer": "NOVEL",
+     "clue": "Book of fiction"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 2,
+     "answer": "MARATHON",
+     "clue": "26.2 mile race"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 5,
+     "answer": "KITTEN",
+     "clue": "Young cat"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 0,
+     "answer": "COOKIE",
+     "clue": "Treat for Santa"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-16",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "T...B..J",
+   "UMBRELLA",
+   "N...R..C",
+   "A...R..K",
+   ".BICYCLE",
+   ".E.L...T",
+   "MEDAL...",
+   "...M...."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 4,
+     "row": 1,
+     "col": 0,
+     "answer": "UMBRELLA",
+     "clue": "Rainy day carry"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 1,
+     "answer": "BICYCLE",
+     "clue": "Two wheeled ride"
+    },
+    {
+     "num": 7,
+     "row": 6,
+     "col": 0,
+     "answer": "MEDAL",
+     "clue": "Olympic prize"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "TUNA",
+     "clue": "Sushi fish"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 4,
+     "answer": "BERRY",
+     "clue": "Blue or straw fruit"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 7,
+     "answer": "JACKET",
+     "clue": "Light coat"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 1,
+     "answer": "BEE",
+     "clue": "Honey maker"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 3,
+     "answer": "CLAM",
+     "clue": "Chowder shellfish"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-17",
+  "width": 8,
+  "height": 7,
+  "grid": [
+   ".V.IRIS.",
+   ".A..I.A.",
+   "SNOWBALL",
+   "L...B.T.",
+   "E.ZOO...",
+   "D...NEST",
+   "S......."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "IRIS",
+     "clue": "Colored part of the eye"
+    },
+    {
+     "num": 5,
+     "row": 2,
+     "col": 0,
+     "answer": "SNOWBALL",
+     "clue": "Winter missile"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 2,
+     "answer": "ZOO",
+     "clue": "Place to see a zebra"
+    },
+    {
+     "num": 7,
+     "row": 5,
+     "col": 4,
+     "answer": "NEST",
+     "clue": "Bird's home"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "VAN",
+     "clue": "Minivan's bigger cousin"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 4,
+     "answer": "RIBBON",
+     "clue": "Gift wrap tie"
+    },
+    {
+     "num": 4,
+     "row": 0,
+     "col": 6,
+     "answer": "SALT",
+     "clue": "Pepper's partner"
+    },
+    {
+     "num": 5,
+     "row": 2,
+     "col": 0,
+     "answer": "SLEDS",
+     "clue": "Hill riders in winter"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-18",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "...ORBIT",
+   ".W...L..",
+   ".I.SPA..",
+   ".N.U.Z..",
+   ".TABLE..",
+   ".E.W....",
+   "ARIA....",
+   "...YOGA."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 3,
+     "answer": "ORBIT",
+     "clue": "Path around the sun"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 3,
+     "answer": "SPA",
+     "clue": "Place for a massage"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 1,
+     "answer": "TABLE",
+     "clue": "Dining room centerpiece"
+    },
+    {
+     "num": 6,
+     "row": 6,
+     "col": 0,
+     "answer": "ARIA",
+     "clue": "Opera solo"
+    },
+    {
+     "num": 7,
+     "row": 7,
+     "col": 3,
+     "answer": "YOGA",
+     "clue": "Class with downward dog"
+    }
+   ],
+   "down": [
+    {
+     "num": 2,
+     "row": 0,
+     "col": 5,
+     "answer": "BLAZE",
+     "clue": "Big fire"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 1,
+     "answer": "WINTER",
+     "clue": "Ski season"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 3,
+     "answer": "SUBWAY",
+     "clue": "NYC underground train"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-19",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "..CHESS.",
+   "..R.....",
+   "..O.R...",
+   "PASTA..S",
+   "I.S.I..U",
+   "ALIEN..G",
+   "N.N....A",
+   "O.GUITAR"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 2,
+     "answer": "CHESS",
+     "clue": "Game with checkmate"
+    },
+    {
+     "num": 3,
+     "row": 3,
+     "col": 0,
+     "answer": "PASTA",
+     "clue": "Penne or rigatoni"
+    },
+    {
+     "num": 5,
+     "row": 5,
+     "col": 0,
+     "answer": "ALIEN",
+     "clue": "Martian, say"
+    },
+    {
+     "num": 6,
+     "row": 7,
+     "col": 2,
+     "answer": "GUITAR",
+     "clue": "Six string instrument"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 2,
+     "answer": "CROSSING",
+     "clue": "Place to cross the street"
+    },
+    {
+     "num": 2,
+     "row": 2,
+     "col": 4,
+     "answer": "RAIN",
+     "clue": "Reason for an umbrella"
+    },
+    {
+     "num": 3,
+     "row": 3,
+     "col": 0,
+     "answer": "PIANO",
+     "clue": "Instrument with 88 keys"
+    },
+    {
+     "num": 4,
+     "row": 3,
+     "col": 7,
+     "answer": "SUGAR",
+     "clue": "Sweet stuff"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-20",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "....B...",
+   "ASH.A...",
+   "..O.S...",
+   "SOCCER..",
+   "P.K.B..R",
+   "OPERA..E",
+   "O.Y.L..E",
+   "N...LOAF"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 2,
+     "row": 1,
+     "col": 0,
+     "answer": "ASH",
+     "clue": "What a campfire leaves"
+    },
+    {
+     "num": 4,
+     "row": 3,
+     "col": 0,
+     "answer": "SOCCER",
+     "clue": "Barcelona's sport"
+    },
+    {
+     "num": 6,
+     "row": 5,
+     "col": 0,
+     "answer": "OPERA",
+     "clue": "Show at the Met"
+    },
+    {
+     "num": 7,
+     "row": 7,
+     "col": 4,
+     "answer": "LOAF",
+     "clue": "Bread unit"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 4,
+     "answer": "BASEBALL",
+     "clue": "Yankees' sport"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 2,
+     "answer": "HOCKEY",
+     "clue": "Rangers' sport"
+    },
+    {
+     "num": 4,
+     "row": 3,
+     "col": 0,
+     "answer": "SPOON",
+     "clue": "Soup utensil"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 7,
+     "answer": "REEF",
+     "clue": "Coral formation"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-21",
+  "width": 8,
+  "height": 7,
+  "grid": [
+   "RABBIT..",
+   "...A.O..",
+   "BLANKET.",
+   "...J..R.",
+   "...OCEAN",
+   "....O.I.",
+   "....DEN."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "RABBIT",
+     "clue": "Easter animal"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 0,
+     "answer": "BLANKET",
+     "clue": "Bed cover"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 3,
+     "answer": "OCEAN",
+     "clue": "Atlantic or Pacific"
+    },
+    {
+     "num": 8,
+     "row": 6,
+     "col": 4,
+     "answer": "DEN",
+     "clue": "Lion's home, or a cozy room"
+    }
+   ],
+   "down": [
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "BANJO",
+     "clue": "Bluegrass instrument"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 5,
+     "answer": "TOE",
+     "clue": "Pinky's place on the foot"
+    },
+    {
+     "num": 5,
+     "row": 2,
+     "col": 6,
+     "answer": "TRAIN",
+     "clue": "Metro North vehicle"
+    },
+    {
+     "num": 7,
+     "row": 4,
+     "col": 4,
+     "answer": "COD",
+     "clue": "Fish in fish and chips"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-22",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "D..H...V",
+   "A.CANDLE",
+   "R..R.O.L",
+   "TRAVEL.V",
+   ".E.E.PIE",
+   ".L.S.H.T",
+   ".A.T.I..",
+   ".Y...N.."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 4,
+     "row": 1,
+     "col": 2,
+     "answer": "CANDLE",
+     "clue": "Wick holder"
+    },
+    {
+     "num": 6,
+     "row": 3,
+     "col": 0,
+     "answer": "TRAVEL",
+     "clue": "See the world"
+    },
+    {
+     "num": 8,
+     "row": 4,
+     "col": 5,
+     "answer": "PIE",
+     "clue": "Thanksgiving dessert"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "DART",
+     "clue": "Pub game missile"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "HARVEST",
+     "clue": "Fall crop gathering"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 7,
+     "answer": "VELVET",
+     "clue": "Soft fabric"
+    },
+    {
+     "num": 5,
+     "row": 1,
+     "col": 5,
+     "answer": "DOLPHIN",
+     "clue": "Smart sea mammal"
+    },
+    {
+     "num": 7,
+     "row": 3,
+     "col": 1,
+     "answer": "RELAY",
+     "clue": "Baton race"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-23",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   "...STEAM",
+   "...N....",
+   "APRON..F",
+   "N..W.D.I",
+   "CHAMPION",
+   "H..A.M.A",
+   "ORANGE.L",
+   "R......E"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 3,
+     "answer": "STEAM",
+     "clue": "Kettle output"
+    },
+    {
+     "num": 2,
+     "row": 2,
+     "col": 0,
+     "answer": "APRON",
+     "clue": "Chef's cover up"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 0,
+     "answer": "CHAMPION",
+     "clue": "Title winner"
+    },
+    {
+     "num": 6,
+     "row": 6,
+     "col": 0,
+     "answer": "ORANGE",
+     "clue": "Citrus fruit"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 3,
+     "answer": "SNOWMAN",
+     "clue": "Frosty, for one"
+    },
+    {
+     "num": 2,
+     "row": 2,
+     "col": 0,
+     "answer": "ANCHOR",
+     "clue": "Ship stopper"
+    },
+    {
+     "num": 3,
+     "row": 2,
+     "col": 7,
+     "answer": "FINALE",
+     "clue": "Show's last act"
+    },
+    {
+     "num": 4,
+     "row": 3,
+     "col": 5,
+     "answer": "DIME",
+     "clue": "Ten cents"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-24",
+  "width": 7,
+  "height": 8,
+  "grid": [
+   "LASSO..",
+   ".C.A...",
+   "MOON...",
+   ".R.D...",
+   "SNOW.E.",
+   "O..ISLE",
+   "U..C.M.",
+   "P..H..."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "LASSO",
+     "clue": "Cowboy's rope"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 0,
+     "answer": "MOON",
+     "clue": "It has phases"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 0,
+     "answer": "SNOW",
+     "clue": "Stuff for a snowman"
+    },
+    {
+     "num": 7,
+     "row": 5,
+     "col": 3,
+     "answer": "ISLE",
+     "clue": "Small island"
+    }
+   ],
+   "down": [
+    {
+     "num": 2,
+     "row": 0,
+     "col": 1,
+     "answer": "ACORN",
+     "clue": "Squirrel snack"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 3,
+     "answer": "SANDWICH",
+     "clue": "Lunch between bread"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 0,
+     "answer": "SOUP",
+     "clue": "Chicken noodle, for one"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 5,
+     "answer": "ELM",
+     "clue": "Shade tree"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-25",
+  "width": 8,
+  "height": 7,
+  "grid": [
+   "...B....",
+   "...ARC..",
+   ".BUS...S",
+   ".R.KAYAK",
+   "LAKE...I",
+   ".V.TEE..",
+   ".O......"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 2,
+     "row": 1,
+     "col": 3,
+     "answer": "ARC",
+     "clue": "Rainbow shape"
+    },
+    {
+     "num": 3,
+     "row": 2,
+     "col": 1,
+     "answer": "BUS",
+     "clue": "Yellow ride to school"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 3,
+     "answer": "KAYAK",
+     "clue": "Paddled boat for one"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 0,
+     "answer": "LAKE",
+     "clue": "Placid, for one"
+    },
+    {
+     "num": 7,
+     "row": 5,
+     "col": 3,
+     "answer": "TEE",
+     "clue": "Golf ball holder"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 3,
+     "answer": "BASKET",
+     "clue": "Hoop in hoops"
+    },
+    {
+     "num": 3,
+     "row": 2,
+     "col": 1,
+     "answer": "BRAVO",
+     "clue": "Shout at the opera"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 7,
+     "answer": "SKI",
+     "clue": "Hit the slopes"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-26",
+  "width": 6,
+  "height": 8,
+  "grid": [
+   ".....C",
+   "..A..O",
+   "GOLF.R",
+   "..O..A",
+   ".PEARL",
+   ".O.C..",
+   "PEAR..",
+   ".T.EGG"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 3,
+     "row": 2,
+     "col": 0,
+     "answer": "GOLF",
+     "clue": "Game with birdies and bogeys"
+    },
+    {
+     "num": 4,
+     "row": 4,
+     "col": 1,
+     "answer": "PEARL",
+     "clue": "Oyster gem"
+    },
+    {
+     "num": 6,
+     "row": 6,
+     "col": 0,
+     "answer": "PEAR",
+     "clue": "Bartlett fruit"
+    },
+    {
+     "num": 7,
+     "row": 7,
+     "col": 3,
+     "answer": "EGG",
+     "clue": "Omelet starter"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 5,
+     "answer": "CORAL",
+     "clue": "Reef builder"
+    },
+    {
+     "num": 2,
+     "row": 1,
+     "col": 2,
+     "answer": "ALOE",
+     "clue": "Sunburn soother"
+    },
+    {
+     "num": 4,
+     "row": 4,
+     "col": 1,
+     "answer": "POET",
+     "clue": "Robert Frost, for one"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 3,
+     "answer": "ACRE",
+     "clue": "Unit of farmland"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-27",
+  "width": 8,
+  "height": 7,
+  "grid": [
+   ".L.O...D",
+   ".O.W.R.A",
+   ".BALLOON",
+   ".S...B.C",
+   "ATE..ICE",
+   ".E...N..",
+   "BREAD..."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 5,
+     "row": 2,
+     "col": 1,
+     "answer": "BALLOON",
+     "clue": "Party floater"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 0,
+     "answer": "ATE",
+     "clue": "Had dinner"
+    },
+    {
+     "num": 7,
+     "row": 4,
+     "col": 5,
+     "answer": "ICE",
+     "clue": "What a Zamboni smooths"
+    },
+    {
+     "num": 8,
+     "row": 6,
+     "col": 0,
+     "answer": "BREAD",
+     "clue": "Sandwich holder"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "LOBSTER",
+     "clue": "Maine shellfish"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "OWL",
+     "clue": "Night bird that hoots"
+    },
+    {
+     "num": 3,
+     "row": 0,
+     "col": 7,
+     "answer": "DANCE",
+     "clue": "First one at a wedding"
+    },
+    {
+     "num": 4,
+     "row": 1,
+     "col": 5,
+     "answer": "ROBIN",
+     "clue": "Spring bird"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-28",
+  "width": 8,
+  "height": 8,
+  "grid": [
+   ".LADDER.",
+   "...I....",
+   "..DAISY.",
+   "...M.K.C",
+   "..POTATO",
+   ".Y.N.T.A",
+   "SADDLE.T",
+   ".K......"
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 1,
+     "answer": "LADDER",
+     "clue": "Climbing tool"
+    },
+    {
+     "num": 3,
+     "row": 2,
+     "col": 2,
+     "answer": "DAISY",
+     "clue": "Flower in a he loves me game"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 2,
+     "answer": "POTATO",
+     "clue": "Spud"
+    },
+    {
+     "num": 8,
+     "row": 6,
+     "col": 0,
+     "answer": "SADDLE",
+     "clue": "Horse seat"
+    }
+   ],
+   "down": [
+    {
+     "num": 2,
+     "row": 0,
+     "col": 3,
+     "answer": "DIAMOND",
+     "clue": "Baseball field"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 5,
+     "answer": "SKATE",
+     "clue": "Glide on ice"
+    },
+    {
+     "num": 5,
+     "row": 3,
+     "col": 7,
+     "answer": "COAT",
+     "clue": "Winter layer"
+    },
+    {
+     "num": 7,
+     "row": 5,
+     "col": 1,
+     "answer": "YAK",
+     "clue": "Chat on and on"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-29",
+  "width": 8,
+  "height": 7,
+  "grid": [
+   "....CAB.",
+   "...V..U.",
+   ".PLANET.",
+   ".L.S..T.",
+   "BAKE..E.",
+   ".N..PARK",
+   "ZERO...."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 4,
+     "answer": "CAB",
+     "clue": "Yellow car hailed in Manhattan"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 1,
+     "answer": "PLANET",
+     "clue": "Mars or Venus"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 0,
+     "answer": "BAKE",
+     "clue": "Make cookies"
+    },
+    {
+     "num": 6,
+     "row": 5,
+     "col": 4,
+     "answer": "PARK",
+     "clue": "Central, in NYC"
+    },
+    {
+     "num": 7,
+     "row": 6,
+     "col": 0,
+     "answer": "ZERO",
+     "clue": "Love, in tennis"
+    }
+   ],
+   "down": [
+    {
+     "num": 2,
+     "row": 0,
+     "col": 6,
+     "answer": "BUTTER",
+     "clue": "Toast spread"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 3,
+     "answer": "VASE",
+     "clue": "Flower holder"
+    },
+    {
+     "num": 4,
+     "row": 2,
+     "col": 1,
+     "answer": "PLANE",
+     "clue": "Way to fly to Australia"
+    }
+   ]
+  }
+ },
+ {
+  "date": "spare-30",
+  "width": 7,
+  "height": 7,
+  "grid": [
+   "P...H..",
+   "E.FROG.",
+   "N.E.T..",
+   "GRAPE..",
+   "U.S.LAP",
+   "I.T..R.",
+   "N..OAK."
+  ],
+  "clues": {
+   "across": [
+    {
+     "num": 3,
+     "row": 1,
+     "col": 2,
+     "answer": "FROG",
+     "clue": "Pond hopper"
+    },
+    {
+     "num": 4,
+     "row": 3,
+     "col": 0,
+     "answer": "GRAPE",
+     "clue": "Wine fruit"
+    },
+    {
+     "num": 5,
+     "row": 4,
+     "col": 4,
+     "answer": "LAP",
+     "clue": "One trip around the track"
+    },
+    {
+     "num": 7,
+     "row": 6,
+     "col": 3,
+     "answer": "OAK",
+     "clue": "Tree from an acorn"
+    }
+   ],
+   "down": [
+    {
+     "num": 1,
+     "row": 0,
+     "col": 0,
+     "answer": "PENGUIN",
+     "clue": "Tuxedoed bird"
+    },
+    {
+     "num": 2,
+     "row": 0,
+     "col": 4,
+     "answer": "HOTEL",
+     "clue": "Place with a lobby"
+    },
+    {
+     "num": 3,
+     "row": 1,
+     "col": 2,
+     "answer": "FEAST",
+     "clue": "Big holiday meal"
+    },
+    {
+     "num": 6,
+     "row": 4,
+     "col": 5,
+     "answer": "ARK",
+     "clue": "Noah's big boat"
+    }
+   ]
+  }
+ }
+]
