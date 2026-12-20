@@ -20,7 +20,7 @@
      "row": 1,
      "col": 0,
      "answer": "SUNRISE",
-     "clue": "Start of the day"
+     "clue": "Opposite of sunset"
     },
     {
      "num": 5,
@@ -74,7 +74,8 @@
      "clue": "Sushi base"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-2",
@@ -151,7 +152,8 @@
      "clue": "Movie house"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-3",
@@ -228,7 +230,8 @@
      "clue": "Ice house"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-4",
@@ -304,7 +307,8 @@
      "clue": "Thin French pancake"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-5",
@@ -381,7 +385,8 @@
      "clue": "Earl Grey, for one"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-6",
@@ -458,7 +463,8 @@
      "clue": "What you're solving"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-7",
@@ -533,7 +539,8 @@
      "clue": "Wild weather"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-8",
@@ -610,7 +617,8 @@
      "clue": "Ocean giant"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-9",
@@ -687,7 +695,8 @@
      "clue": "Goal's backing"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-10",
@@ -763,7 +772,8 @@
      "clue": "Fedora, for one"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-11",
@@ -839,7 +849,8 @@
      "clue": "Fragrant wood for a closet"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-12",
@@ -915,7 +926,8 @@
      "clue": "Tiny advantage"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-13",
@@ -992,7 +1004,8 @@
      "clue": "Hudson, for one"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-14",
@@ -1067,7 +1080,8 @@
      "clue": "Net result in soccer"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-15",
@@ -1144,7 +1158,8 @@
      "clue": "Treat for Santa"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-16",
@@ -1221,7 +1236,8 @@
      "clue": "Chowder shellfish"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-17",
@@ -1273,7 +1289,7 @@
      "row": 0,
      "col": 1,
      "answer": "VAN",
-     "clue": "Minivan's bigger cousin"
+     "clue": "Delivery vehicle with sliding doors"
     },
     {
      "num": 3,
@@ -1297,7 +1313,8 @@
      "clue": "Hill riders in winter"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-18",
@@ -1374,7 +1391,8 @@
      "clue": "NYC underground train"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-19",
@@ -1451,7 +1469,8 @@
      "clue": "Sweet stuff"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-20",
@@ -1528,7 +1547,8 @@
      "clue": "Coral formation"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-21",
@@ -1604,7 +1624,8 @@
      "clue": "Fish in fish and chips"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-22",
@@ -1681,7 +1702,8 @@
      "clue": "Baton race"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-23",
@@ -1758,7 +1780,8 @@
      "clue": "Ten cents"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-24",
@@ -1835,7 +1858,8 @@
      "clue": "Shade tree"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-25",
@@ -1911,7 +1935,8 @@
      "clue": "Hit the slopes"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-26",
@@ -1988,7 +2013,8 @@
      "clue": "Unit of farmland"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-27",
@@ -2064,7 +2090,8 @@
      "clue": "Spring bird"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-28",
@@ -2141,7 +2168,8 @@
      "clue": "Chat on and on"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-29",
@@ -2217,7 +2245,8 @@
      "clue": "Way to fly to Australia"
     }
    ]
-  }
+  },
+  "reviewed": true
  },
  {
   "date": "spare-30",
@@ -2293,6 +2322,7 @@
      "clue": "Noah's big boat"
     }
    ]
-  }
+  },
+  "reviewed": true
  }
 ]
