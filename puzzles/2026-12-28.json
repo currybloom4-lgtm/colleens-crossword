@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-28",
+ "width": 7,
+ "height": 8,
+ "grid": [
+  "...SOUP",
+  "...U..A",
+  ".L.I..S",
+  "TENT..S",
+  ".T.C..P",
+  ".TEA..O",
+  ".E.STAR",
+  "TREE..T"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 3,
+    "answer": "SOUP",
+    "clue": "Hot bowl for a cold night"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 0,
+    "answer": "TENT",
+    "clue": "Shelter for camping"
+   },
+   {
+    "num": 5,
+    "row": 5,
+    "col": 1,
+    "answer": "TEA",
+    "clue": "Hot drink from leaves"
+   },
+   {
+    "num": 6,
+    "row": 6,
+    "col": 3,
+    "answer": "STAR",
+    "clue": "Bright point in the night sky"
+   },
+   {
+    "num": 7,
+    "row": 7,
+    "col": 0,
+    "answer": "TREE",
+    "clue": "Oak or maple"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 3,
+    "answer": "SUITCASE",
+    "clue": "Bag with wheels for travel"
+   },
+   {
+    "num": 2,
+    "row": 0,
+    "col": 6,
+    "answer": "PASSPORT",
+    "clue": "Booklet you show at a border"
+   },
+   {
+    "num": 3,
+    "row": 2,
+    "col": 1,
+    "answer": "LETTER",
+    "clue": "Note sent in an envelope"
+   }
+  ]
+ },
+ "reviewed": true
+}
