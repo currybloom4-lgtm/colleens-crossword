@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-29",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  ".S......",
+  "ONION...",
+  ".E.C.L..",
+  "RACE.A..",
+  ".K.A.N..",
+  "REINDEER",
+  ".R....L.",
+  "..SCARF."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 2,
+    "row": 1,
+    "col": 0,
+    "answer": "ONION",
+    "clue": "Bulb that can make you cry when you cut it"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 0,
+    "answer": "RACE",
+    "clue": "Contest of speed"
+   },
+   {
+    "num": 6,
+    "row": 5,
+    "col": 0,
+    "answer": "REINDEER",
+    "clue": "Animal that pulls a sleigh"
+   },
+   {
+    "num": 8,
+    "row": 7,
+    "col": 2,
+    "answer": "SCARF",
+    "clue": "Wool wrap for a cold neck"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 1,
+    "answer": "SNEAKER",
+    "clue": "Running shoe"
+   },
+   {
+    "num": 3,
+    "row": 1,
+    "col": 3,
+    "answer": "OCEAN",
+    "clue": "Atlantic or Pacific"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 5,
+    "answer": "LANE",
+    "clue": "Swimming pool or highway strip"
+   },
+   {
+    "num": 7,
+    "row": 5,
+    "col": 6,
+    "answer": "ELF",
+    "clue": "Workshop helper at the North Pole"
+   }
+  ]
+ },
+ "reviewed": true
+}
