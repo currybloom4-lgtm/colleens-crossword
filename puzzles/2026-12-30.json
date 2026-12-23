@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-30",
+ "width": 8,
+ "height": 7,
+ "grid": [
+  "TULIP...",
+  "..E.A...",
+  "..M.SALT",
+  "..OAT.A.",
+  "..N.ANT.",
+  "......T.",
+  ".....EEL"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 0,
+    "answer": "TULIP",
+    "clue": "Spring flower from a bulb"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 4,
+    "answer": "SALT",
+    "clue": "Shaker partner of pepper"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 2,
+    "answer": "OAT",
+    "clue": "Grain in a breakfast bowl"
+   },
+   {
+    "num": 7,
+    "row": 4,
+    "col": 4,
+    "answer": "ANT",
+    "clue": "Small picnic pest"
+   },
+   {
+    "num": 8,
+    "row": 6,
+    "col": 5,
+    "answer": "EEL",
+    "clue": "Long slippery fish"
+   }
+  ],
+  "down": [
+   {
+    "num": 2,
+    "row": 0,
+    "col": 2,
+    "answer": "LEMON",
+    "clue": "Sour yellow citrus fruit"
+   },
+   {
+    "num": 3,
+    "row": 0,
+    "col": 4,
+    "answer": "PASTA",
+    "clue": "Spaghetti or penne"
+   },
+   {
+    "num": 5,
+    "row": 2,
+    "col": 6,
+    "answer": "LATTE",
+    "clue": "Coffee drink with steamed milk"
+   }
+  ]
+ },
+ "reviewed": true
+}
