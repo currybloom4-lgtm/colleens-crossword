@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-31",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  "CLOCK...",
+  "...O....",
+  "STONE.H.",
+  "P..F..O.",
+  "ROSE..T.",
+  "I..TIMES",
+  "N..T..L.",
+  "TRAIL..."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 0,
+    "answer": "CLOCK",
+    "clue": "It ticks on the wall"
+   },
+   {
+    "num": 3,
+    "row": 2,
+    "col": 0,
+    "answer": "STONE",
+    "clue": "Small rock"
+   },
+   {
+    "num": 5,
+    "row": 4,
+    "col": 0,
+    "answer": "ROSE",
+    "clue": "Red flower with thorns"
+   },
+   {
+    "num": 6,
+    "row": 5,
+    "col": 3,
+    "answer": "TIMES",
+    "clue": "New York square with a famous ball drop"
+   },
+   {
+    "num": 7,
+    "row": 7,
+    "col": 0,
+    "answer": "TRAIL",
+    "clue": "Path through the woods"
+   }
+  ],
+  "down": [
+   {
+    "num": 2,
+    "row": 0,
+    "col": 3,
+    "answer": "CONFETTI",
+    "clue": "Paper bits tossed at a celebration"
+   },
+   {
+    "num": 3,
+    "row": 2,
+    "col": 0,
+    "answer": "SPRINT",
+    "clue": "Short dash at full speed"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 6,
+    "answer": "HOTEL",
+    "clue": "Place to stay on a trip"
+   }
+  ]
+ },
+ "reviewed": true
+}
