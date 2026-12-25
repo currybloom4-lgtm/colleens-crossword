@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-01",
+ "width": 7,
+ "height": 8,
+ "grid": [
+  "....BAT",
+  "PIZZA..",
+  "E...S..",
+  "A.BREAD",
+  "C...B.A",
+  "H.LEARN",
+  "....L.C",
+  "RESOLVE"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 4,
+    "answer": "BAT",
+    "clue": "Club swung at home plate"
+   },
+   {
+    "num": 2,
+    "row": 1,
+    "col": 0,
+    "answer": "PIZZA",
+    "clue": "Pie sold by the slice in Brooklyn"
+   },
+   {
+    "num": 3,
+    "row": 3,
+    "col": 2,
+    "answer": "BREAD",
+    "clue": "Loaf from the bakery"
+   },
+   {
+    "num": 5,
+    "row": 5,
+    "col": 2,
+    "answer": "LEARN",
+    "clue": "Study and gain a new skill"
+   },
+   {
+    "num": 6,
+    "row": 7,
+    "col": 0,
+    "answer": "RESOLVE",
+    "clue": "Settle, as a dispute or a problem"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 4,
+    "answer": "BASEBALL",
+    "clue": "Sport of the Yankees and the Mets"
+   },
+   {
+    "num": 2,
+    "row": 1,
+    "col": 0,
+    "answer": "PEACH",
+    "clue": "Fuzzy fruit from Georgia"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 6,
+    "answer": "DANCE",
+    "clue": "First one is for the newlyweds"
+   }
+  ]
+ },
+ "reviewed": true
+}
