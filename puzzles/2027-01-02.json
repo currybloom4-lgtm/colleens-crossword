@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-02",
+ "width": 7,
+ "height": 8,
+ "grid": [
+  "...TRIP",
+  "....I.A",
+  "A.R.N.C",
+  "T.EAGLE",
+  "L.S..I.",
+  "A.O..N.",
+  "STRIDE.",
+  "..T..R."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 3,
+    "answer": "TRIP",
+    "clue": "Journey or vacation"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 2,
+    "answer": "EAGLE",
+    "clue": "Score of two under par on a hole"
+   },
+   {
+    "num": 8,
+    "row": 6,
+    "col": 0,
+    "answer": "STRIDE",
+    "clue": "Long step while running"
+   }
+  ],
+  "down": [
+   {
+    "num": 2,
+    "row": 0,
+    "col": 4,
+    "answer": "RING",
+    "clue": "Band on a bride's finger"
+   },
+   {
+    "num": 3,
+    "row": 0,
+    "col": 6,
+    "answer": "PACE",
+    "clue": "Runner's speed per mile"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 0,
+    "answer": "ATLAS",
+    "clue": "Book of maps"
+   },
+   {
+    "num": 5,
+    "row": 2,
+    "col": 2,
+    "answer": "RESORT",
+    "clue": "Vacation spot with a pool"
+   },
+   {
+    "num": 7,
+    "row": 3,
+    "col": 5,
+    "answer": "LINER",
+    "clue": "Big ship for an ocean cruise"
+   }
+  ]
+ },
+ "reviewed": true
+}
