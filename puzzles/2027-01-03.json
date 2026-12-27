@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-03",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  "...C.R..",
+  ".STADIUM",
+  ".E.L.D.A",
+  "CAKE.D.P",
+  ".S.N.L..",
+  "NOODLE..",
+  ".N.A....",
+  "...ROUTE"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "row": 1,
+    "col": 1,
+    "answer": "STADIUM",
+    "clue": "Big sports venue"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 0,
+    "answer": "CAKE",
+    "clue": "Tiered dessert at a reception"
+   },
+   {
+    "num": 6,
+    "row": 5,
+    "col": 0,
+    "answer": "NOODLE",
+    "clue": "Strand of ramen"
+   },
+   {
+    "num": 7,
+    "row": 7,
+    "col": 3,
+    "answer": "ROUTE",
+    "clue": "Path from start to finish"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 3,
+    "answer": "CALENDAR",
+    "clue": "Wall chart of days and months"
+   },
+   {
+    "num": 2,
+    "row": 0,
+    "col": 5,
+    "answer": "RIDDLE",
+    "clue": "Puzzle question with a clever answer"
+   },
+   {
+    "num": 3,
+    "row": 1,
+    "col": 1,
+    "answer": "SEASON",
+    "clue": "Winter or spring"
+   },
+   {
+    "num": 4,
+    "row": 1,
+    "col": 7,
+    "answer": "MAP",
+    "clue": "Paper guide for a road trip"
+   }
+  ]
+ },
+ "reviewed": true
+}
