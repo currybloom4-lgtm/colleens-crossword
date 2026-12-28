@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-04",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  ".T.H....",
+  "MEDAL...",
+  ".N.R....",
+  ".ORBIT.A",
+  ".R.O.R.T",
+  "...ROAST",
+  ".....I.I",
+  "..RENT.C"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "row": 1,
+    "col": 0,
+    "answer": "MEDAL",
+    "clue": "Prize hung around a winner's neck"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 1,
+    "answer": "ORBIT",
+    "clue": "Path of a moon"
+   },
+   {
+    "num": 7,
+    "row": 5,
+    "col": 3,
+    "answer": "ROAST",
+    "clue": "Sunday dinner cut of beef"
+   },
+   {
+    "num": 8,
+    "row": 7,
+    "col": 2,
+    "answer": "RENT",
+    "clue": "Monthly payment to a landlord"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 1,
+    "answer": "TENOR",
+    "clue": "Male singing voice above baritone"
+   },
+   {
+    "num": 2,
+    "row": 0,
+    "col": 3,
+    "answer": "HARBOR",
+    "clue": "Sheltered water where ships dock"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 5,
+    "answer": "TRAIT",
+    "clue": "Feature of one's character"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 7,
+    "answer": "ATTIC",
+    "clue": "Room under the roof"
+   }
+  ]
+ },
+ "reviewed": true
+}
