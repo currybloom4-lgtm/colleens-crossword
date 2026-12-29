@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-05",
+ "width": 6,
+ "height": 8,
+ "grid": [
+  ".OASIS",
+  "L..O..",
+  "A..L..",
+  "TIRES.",
+  "E.A.T.",
+  "RODEO.",
+  "..I.L.",
+  ".TOTE."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 1,
+    "answer": "OASIS",
+    "clue": "Desert water spot"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 0,
+    "answer": "TIRES",
+    "clue": "Car parts that may need air"
+   },
+   {
+    "num": 7,
+    "row": 5,
+    "col": 0,
+    "answer": "RODEO",
+    "clue": "Bull riding show"
+   },
+   {
+    "num": 8,
+    "row": 7,
+    "col": 1,
+    "answer": "TOTE",
+    "clue": "Canvas carryall for the beach"
+   }
+  ],
+  "down": [
+   {
+    "num": 2,
+    "row": 0,
+    "col": 3,
+    "answer": "SOLE",
+    "clue": "Bottom of a running shoe"
+   },
+   {
+    "num": 3,
+    "row": 1,
+    "col": 0,
+    "answer": "LATER",
+    "clue": "See you ___!"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 2,
+    "answer": "RADIO",
+    "clue": "Device for hearing a ball game in the car"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 4,
+    "answer": "STOLE",
+    "clue": "Fur wrap for a bride"
+   }
+  ]
+ },
+ "reviewed": true
+}
