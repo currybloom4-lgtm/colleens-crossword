@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-06",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  ".S......",
+  "ALTAR...",
+  ".A..I..S",
+  ".T..VEIL",
+  "LEASE..E",
+  "A...RATE",
+  "K......T",
+  "E......."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 2,
+    "row": 1,
+    "col": 0,
+    "answer": "ALTAR",
+    "clue": "Place where a couple says I do"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 4,
+    "answer": "VEIL",
+    "clue": "Sheer fabric over a bride's face"
+   },
+   {
+    "num": 6,
+    "row": 4,
+    "col": 0,
+    "answer": "LEASE",
+    "clue": "Rental agreement for an apartment"
+   },
+   {
+    "num": 7,
+    "row": 5,
+    "col": 4,
+    "answer": "RATE",
+    "clue": "Hotel price per night"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 1,
+    "answer": "SLATE",
+    "clue": "Gray rock for roofs"
+   },
+   {
+    "num": 3,
+    "row": 1,
+    "col": 4,
+    "answer": "RIVER",
+    "clue": "The Hudson, for one"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 7,
+    "answer": "SLEET",
+    "clue": "Icy winter rain"
+   },
+   {
+    "num": 6,
+    "row": 4,
+    "col": 0,
+    "answer": "LAKE",
+    "clue": "Body of water smaller than a sea"
+   }
+  ]
+ },
+ "reviewed": true
+}
