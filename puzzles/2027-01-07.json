@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-07",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  "..ALIEN.",
+  "...E....",
+  "...M...C",
+  "N..OLIVE",
+  "O..N.R.R",
+  "R..A.O.E",
+  "TOAD.N.A",
+  "H..EASEL"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 2,
+    "answer": "ALIEN",
+    "clue": "Visitor from outer space"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 3,
+    "answer": "OLIVE",
+    "clue": "Small fruit pressed for oil"
+   },
+   {
+    "num": 7,
+    "row": 6,
+    "col": 0,
+    "answer": "TOAD",
+    "clue": "Warty cousin of a frog"
+   },
+   {
+    "num": 8,
+    "row": 7,
+    "col": 3,
+    "answer": "EASEL",
+    "clue": "Stand for a painter's canvas"
+   }
+  ],
+  "down": [
+   {
+    "num": 2,
+    "row": 0,
+    "col": 3,
+    "answer": "LEMONADE",
+    "clue": "Summer drink made with sugar and citrus"
+   },
+   {
+    "num": 3,
+    "row": 2,
+    "col": 7,
+    "answer": "CEREAL",
+    "clue": "Breakfast in a bowl with milk"
+   },
+   {
+    "num": 4,
+    "row": 3,
+    "col": 0,
+    "answer": "NORTH",
+    "clue": "Direction a compass points"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 5,
+    "answer": "IRONS",
+    "clue": "Golf clubs or pressing tools"
+   }
+  ]
+ },
+ "reviewed": true
+}
