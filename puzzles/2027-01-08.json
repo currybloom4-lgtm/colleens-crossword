@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-08",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  ".......I",
+  "HONEY..S",
+  ".T...G.L",
+  ".TIARA.A",
+  ".E.I.R.N",
+  ".R.SALAD",
+  "...L.I..",
+  "..TEACH."
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 2,
+    "row": 1,
+    "col": 0,
+    "answer": "HONEY",
+    "clue": "Sweet golden stuff made by bees"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 1,
+    "answer": "TIARA",
+    "clue": "Jeweled crown for a bride or queen"
+   },
+   {
+    "num": 7,
+    "row": 5,
+    "col": 3,
+    "answer": "SALAD",
+    "clue": "Bowl of greens with dressing"
+   },
+   {
+    "num": 8,
+    "row": 7,
+    "col": 2,
+    "answer": "TEACH",
+    "clue": "What a school instructor does"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 7,
+    "answer": "ISLAND",
+    "clue": "Land with water on every side"
+   },
+   {
+    "num": 3,
+    "row": 1,
+    "col": 1,
+    "answer": "OTTER",
+    "clue": "Playful river mammal that floats on its back"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 5,
+    "answer": "GARLIC",
+    "clue": "Pungent bulb with cloves"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 3,
+    "answer": "AISLE",
+    "clue": "Path a bride walks in church"
+   }
+  ]
+ },
+ "reviewed": true
+}
