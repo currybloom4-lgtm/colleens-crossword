@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-09",
+ "width": 8,
+ "height": 8,
+ "grid": [
+  "S...T...",
+  "T..RELAY",
+  "R.E.N...",
+  "E.NEARS.",
+  "A.T.N.N.",
+  "MARATHON",
+  "..E...R.",
+  "..EASTER"
+ ],
+ "clues": {
+  "across": [
+   {
+    "num": 3,
+    "row": 1,
+    "col": 3,
+    "answer": "RELAY",
+    "clue": "Team race with a baton hand off"
+   },
+   {
+    "num": 5,
+    "row": 3,
+    "col": 2,
+    "answer": "NEARS",
+    "clue": "Gets closer to"
+   },
+   {
+    "num": 7,
+    "row": 5,
+    "col": 0,
+    "answer": "MARATHON",
+    "clue": "Race of about 26.2 miles"
+   },
+   {
+    "num": 8,
+    "row": 7,
+    "col": 2,
+    "answer": "EASTER",
+    "clue": "Spring holiday with egg hunts"
+   }
+  ],
+  "down": [
+   {
+    "num": 1,
+    "row": 0,
+    "col": 0,
+    "answer": "STREAM",
+    "clue": "Small flowing brook"
+   },
+   {
+    "num": 2,
+    "row": 0,
+    "col": 4,
+    "answer": "TENANT",
+    "clue": "Person who pays rent to live somewhere"
+   },
+   {
+    "num": 4,
+    "row": 2,
+    "col": 2,
+    "answer": "ENTREE",
+    "clue": "Main dish of a meal"
+   },
+   {
+    "num": 6,
+    "row": 3,
+    "col": 6,
+    "answer": "SNORE",
+    "clue": "Noisy sleep sound"
+   }
+  ]
+ },
+ "reviewed": true
+}
